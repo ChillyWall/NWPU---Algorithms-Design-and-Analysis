@@ -1,0 +1,11 @@
+# 由 md 生成的 LaTeX（make tex / make 重新生成）
+/main.tex
+
+# 编译中间产物与输出
+/build/
+
+# 字体缓存
+.texmf-cache/
+
+# 临时工作目录
+.work/

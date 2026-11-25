@@ -1,0 +1,61 @@
+title: "算法设计与分析"
+subtitle: "期末复习资料 · 分章节整理（重难点标注 + 真题演练）"
+author: "整理自课程 PPT、MIT 6.005 Reading 与历年考题"
+date: "2026 年 11 月"
+subject: "算法设计与分析 · 期末复习"
+keywords:
+  - 分治法
+  - 动态规划
+  - 贪心算法
+  - 回溯法
+  - 分支限界法
+  - 遗传算法
+  - 复杂度分析
+lang: zh-CN
+papersize: a4
+fontsize: 10.5pt
+geometry: "margin=2.1cm"
+linestretch: 1.18
+toc: true
+toc-title: "目　录"
+toc-depth: 2
+toc-orphans: 3
+numbersections: false
+colorlinks: true
+linkcolor: "NavyBlue"
+toccolor: "black"
+urlcolor: "NavyBlue"
+citecolor: "NavyBlue"
+figureTitle: "图"
+tableTitle: "表"
+listingTitle: "代码"
+figPrefix: ["图", "图"]
+eqnPrefix: ["式", "式"]
+tblPrefix: ["表", "表"]
+lstPrefix: ["代码", "代码"]
+secPrefix: ["节", "节"]
+header-includes:
+  - |
+    \input{md/preamble.tex}
+  - |
+    \AtBeginDocument{%
+      \renewcommand{\tablename}{表}%
+      \renewcommand{\figurename}{图}%
+      \renewcommand{\contentsname}{目\hspace{0.6em}录}%
+    }
+booktabs: true
+table-use-row-colors: false
+titlepage: true
+titlepage-color: "1F3864"
+titlepage-text-color: "FFFFFF"
+titlepage-rule-color: "FFFFFF"
+titlepage-rule-height: 3
+titlepage-logo: ""
+logo-width: 0pt
+CJKmainfont: "Noto Serif CJK SC"
+CJKsansfont: "Noto Sans CJK SC"
+CJKmonofont: "Noto Sans Mono CJK SC"
+mainfont: "Libertinus Serif"
+sansfont: "Libertinus Sans"
+monofont: "Libertinus Mono"
+mathfont: "Libertinus Math"
